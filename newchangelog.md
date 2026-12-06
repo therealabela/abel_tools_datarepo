@@ -1,4 +1,5 @@
-- New: leaf blower V2 Beta, the completely rebuilt Siri alternative
-- Full conversations with Google Gemini, ChatGPT, Claude or OpenRouter, by voice or text
-- leaf blower V2 can set alarms, add reminders and open apps for you, with web search built in
-- A guided setup saves your AI, model and API key on your device; say "settings" any time to change them
+- New: CircleAnything, circle anything on your screen and AI tells you what it is
+- Circle, scribble or underline with your finger or Apple Pencil, then search Google, ask a follow-up or copy the answer
+- It defines words, translates text, names products, plants and places, and explains how to solve problems
+- Works with Google Gemini, ChatGPT, Claude or OpenRouter, and can reuse your leaf blower V2 setup
+- Tip: set AssistiveTouch's double-tap to CircleAnything to run it from any app
