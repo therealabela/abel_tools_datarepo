@@ -2047,7 +2047,7 @@
             pitch: 'Circle, scribble or underline anything on your screen and get an instant AI answer, with Google one tap away.',
             desc: 'Run it from any app, circle what you want to know about with your finger or Apple Pencil, and tap Done. CircleAnything tells you what it is, defines words, translates text, names products, plants and places, and explains how to solve problems. Then search Google for it, ask a follow-up or copy the answer. Works with Google Gemini, ChatGPT, Claude or OpenRouter (bring your own API key; Google Gemini has a free tier), and it can reuse your leaf blower V2 setup. Tip: set AssistiveTouch\'s double-tap to CircleAnything to run it from anywhere.',
             pairs: [{ key: 'leaf blower v2 beta', label: 'leaf blower V2 Beta', note: 'Optional, CircleAnything can reuse its AI setup' }],
-            link: 'https://www.icloud.com/shortcuts/f6de345e00124da1b7c0d1fe01b2f97c'
+            link: 'https://www.icloud.com/shortcuts/836748e17b4641078658bb1cf8501f2a'
         },
         'leaf blower v2 beta': {
             title: 'Leaf Blower V2 Beta',
